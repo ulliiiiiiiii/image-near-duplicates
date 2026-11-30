@@ -4,6 +4,7 @@ Find images that are copies of each other, even after they were resized, recolor
 low-quality JPEG. One Python file; its only dependency is Pillow.
 
 ```sh
+pipx install git+https://github.com/ulliiiiiiiii/image-near-duplicates
 near-dupes find photos/                     # groups of near-duplicates in one or more folders
 near-dupes compare a.png b.jpg              # how similar two images are, 0 to 1
 near-dupes check new/*.png --against old/   # which existing images each new one resembles (exit code 1 if any)
